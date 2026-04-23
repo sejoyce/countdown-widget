@@ -38,6 +38,6 @@ CountdownWidget/
 1. Open Android Studio
 2. File → New → Project from existing sources (or just create new Empty Activity project)
 3. Replace/create each file as listed above
-4. Connect your Pixel 7a via USB, enable Developer Options + USB Debugging
+4. Connect your Android via USB, enable Developer Options + USB Debugging
 5. Click Run (green play button)
 "# countdown-widget" 
