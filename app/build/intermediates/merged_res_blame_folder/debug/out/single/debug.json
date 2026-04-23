@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/layout_activity_add_event.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/layout/activity_add_event.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/drawable_color_circle.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/drawable/color_circle.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/layout_item_event.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/drawable_widget_background.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/drawable/widget_background.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/drawable_time_cell_bg.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/drawable/time_cell_bg.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/layout_activity_main.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/drawable_input_background.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/drawable/input_background.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/layout_widget_event_row.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/layout/widget_event_row.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/xml_countdown_widget_info.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/xml/countdown_widget_info.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/layout_widget_countdown.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/layout/widget_countdown.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/drawable_delete_btn_bg.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/drawable/delete_btn_bg.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-merged_res-39:/drawable_card_background.xml.flat",
+        "source": "com.countdown.widget.app-main-41:/drawable/card_background.xml"
+    }
+]

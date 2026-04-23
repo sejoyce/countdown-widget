@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.countdown.widget.app-mergeDebugResources-38:/layout/activity_add_event.xml",
+        "source": "com.countdown.widget.app-main-41:/layout/activity_add_event.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-mergeDebugResources-38:/layout/item_event.xml",
+        "source": "com.countdown.widget.app-main-41:/layout/item_event.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-mergeDebugResources-38:/layout/activity_main.xml",
+        "source": "com.countdown.widget.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-mergeDebugResources-38:/layout/widget_event_row.xml",
+        "source": "com.countdown.widget.app-main-41:/layout/widget_event_row.xml"
+    },
+    {
+        "merged": "com.countdown.widget.app-mergeDebugResources-38:/layout/widget_countdown.xml",
+        "source": "com.countdown.widget.app-main-41:/layout/widget_countdown.xml"
+    }
+]

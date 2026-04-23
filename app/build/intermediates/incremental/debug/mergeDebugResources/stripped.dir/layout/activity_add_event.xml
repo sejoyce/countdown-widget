@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F1A"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New Countdown"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:fontFamily="sans-serif-black"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Event Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EVENT NAME"
+            android:textColor="#99FFFFFF"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/input_background"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#55FFFFFF"
+            android:hint="Birthday, Trip, Launch..."
+            android:textSize="16sp"
+            android:inputType="textCapSentences"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Date Row -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DATE"
+            android:textColor="#99FFFFFF"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnPickDate"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:background="@drawable/input_background"
+                android:layout_marginEnd="8dp"
+                android:textColor="#FFFFFF"
+                android:text="Pick Date" />
+
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="2"
+                android:background="@drawable/input_background"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:gravity="center_vertical"
+                android:paddingStart="16dp"
+                android:text="—" />
+        </LinearLayout>
+
+        <!-- Time Row -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIME"
+            android:textColor="#99FFFFFF"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="28dp">
+
+            <Button
+                android:id="@+id/btnPickTime"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:background="@drawable/input_background"
+                android:layout_marginEnd="8dp"
+                android:textColor="#FFFFFF"
+                android:text="Pick Time" />
+
+            <TextView
+                android:id="@+id/tvTime"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="2"
+                android:background="@drawable/input_background"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:gravity="center_vertical"
+                android:paddingStart="16dp"
+                android:text="—" />
+        </LinearLayout>
+
+        <!-- Color Picker -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CARD COLOR"
+            android:textColor="#99FFFFFF"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="36dp">
+
+            <View android:id="@+id/color0" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="10dp" android:background="@drawable/color_circle" />
+            <View android:id="@+id/color1" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="10dp" android:background="@drawable/color_circle" />
+            <View android:id="@+id/color2" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="10dp" android:background="@drawable/color_circle" />
+            <View android:id="@+id/color3" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="10dp" android:background="@drawable/color_circle" />
+            <View android:id="@+id/color4" android:layout_width="36dp" android:layout_height="36dp" android:layout_marginEnd="10dp" android:background="@drawable/color_circle" />
+            <View android:id="@+id/color5" android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/color_circle" />
+        </LinearLayout>
+
+        <!-- Buttons -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Add Countdown"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-black"
+            android:backgroundTint="#6C63FF"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Cancel"
+            android:textSize="16sp"
+            android:backgroundTint="#22FFFFFF"
+            android:textColor="#AAFFFFFF" />
+
+    </LinearLayout>
+</ScrollView>
